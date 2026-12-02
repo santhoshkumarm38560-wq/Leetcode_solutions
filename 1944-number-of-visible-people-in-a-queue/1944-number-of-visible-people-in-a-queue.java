@@ -1,6 +1,6 @@
 class Solution {
     public int[] canSeePersonsCount(int[] arr) {
-        Stack<Integer> st=new Stack<>();
+        Deque<Integer> st = new ArrayDeque<>();
         int ans[]=new int[arr.length];
         for (int i=arr.length-1;i>=0;i--){
             int count=0;
