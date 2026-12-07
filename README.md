@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0541-reverse-string-ii](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0541-reverse-string-ii) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1544-make-the-string-great) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2104-sum-of-subarray-ranges](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2487-remove-nodes-from-linked-list) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0011-container-with-most-water) |
 | [0402-remove-k-digits](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0402-remove-k-digits) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2706-buy-two-chocolates](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2706-buy-two-chocolates) |
 ## Prefix Sum
 |  |
@@ -358,12 +361,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1544-make-the-string-great) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0032-longest-valid-parentheses) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Quicksort
 |  |
 | ------- |
