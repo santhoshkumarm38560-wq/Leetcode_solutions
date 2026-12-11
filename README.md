@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 ## Hash Table
 |  |
 | ------- |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [3295-report-spam-message](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/3295-report-spam-message) |
 ## Bracket Sequences
 |  |
