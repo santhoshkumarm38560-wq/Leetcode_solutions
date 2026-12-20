@@ -8,20 +8,20 @@ class StockSpanner {
         index=0;
     }
     public int next(int price) {
-        list.add(price);
         int count=0;
-            while (!st.isEmpty() && price>=list.get(st.peek())){
-                st.pop();
-            }
-            if (st.isEmpty()){
-                count=index+1;
-            }
-            else{
-                count=index-st.peek();
-            }
-            st.push(index);
-            index++;
-            return count;
+        list.add(price);
+        while (!st.isEmpty() && price>=list.get(st.peek())){
+            st.pop();
+        }
+        if (st.isEmpty()){
+            count=index+1;
+        }
+        else{
+            count=index-st.peek();
+        }
+        st.push(index);
+        index++;
+        return count;
     }
 }
 
