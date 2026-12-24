@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0480-sliding-window-median](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0480-sliding-window-median) |
 | [0496-next-greater-element-i](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0480-sliding-window-median](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0480-sliding-window-median) |
 | [0493-reverse-pairs](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0503-next-greater-element-ii) |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
+| [0480-sliding-window-median](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0480-sliding-window-median) |
 ## Merge Sort
 |  |
 | ------- |
@@ -459,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
+| [0480-sliding-window-median](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0480-sliding-window-median) |
 | [0643-maximum-average-subarray-i](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0643-maximum-average-subarray-i) |
 | [2653-sliding-subarray-beauty](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2653-sliding-subarray-beauty) |
 ## Queue
@@ -483,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Treap
 |  |
 | ------- |
+| [0480-sliding-window-median](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0480-sliding-window-median) |
 | [0493-reverse-pairs](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0493-reverse-pairs) |
 ## Tree
 |  |
