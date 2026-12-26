@@ -1,6 +1,6 @@
 class Solution {
     public static int largestRectangleArea(int[] arr) {
-        Stack<Integer> st=new Stack<>();
+        Deque<Integer> st=new ArrayDeque<>();
         int nse=arr.length;
         int pse=-1;
         int max=0;
