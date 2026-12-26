@@ -1,20 +1,27 @@
 class Solution {
     public static int largestRectangleArea(int[] arr) {
-        int largest=0;
+        Stack<Integer> st=new Stack<>();
+        int nse=arr.length;
+        int pse=-1;
+        int max=0;
         for (int i=0;i<arr.length;i++){
-            int j=i-1;
-            int k=i+1;
-            while (j>=0 && arr[i]<=arr[j]){
-                j--;
+            while (!st.isEmpty() && arr[i]<arr[st.peek()]){
+                int element=st.pop();
+                nse=i;
+                pse=st.isEmpty() ? -1 :st.peek();
+                int area=arr[element]*(nse-pse-1);
+                max=Math.max(max,area);
             }
-            while (k<arr.length && arr[i]<=arr[k]){
-                k++;
-            }
-            int width=k-j-1;
-            int max=arr[i]*width;
-            largest=Math.max(largest, max);
+            st.push(i);
         }
-        return largest;
+        while(!st.isEmpty()){
+            int element=st.pop();
+            nse=arr.length;
+            pse=st.isEmpty() ? -1 :st.peek();
+            int area=arr[element]*(nse-pse-1);
+            max=Math.max(max,area);
+        }
+        return max;
     }
     public static int maximal_rectangle(char arr[][]){
         int ans[][]=new int[arr.length][arr[0].length];
