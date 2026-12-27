@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0541-reverse-string-ii](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0541-reverse-string-ii) |
+| [0962-maximum-width-ramp](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0962-maximum-width-ramp) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0907-sum-of-subarray-minimums) |
+| [0962-maximum-width-ramp](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0962-maximum-width-ramp) |
 | [1019-next-greater-node-in-linked-list](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1472-design-browser-history](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1472-design-browser-history) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0907-sum-of-subarray-minimums) |
+| [0962-maximum-width-ramp](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0962-maximum-width-ramp) |
 | [1019-next-greater-node-in-linked-list](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1472-design-browser-history](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1472-design-browser-history) |
@@ -327,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0907-sum-of-subarray-minimums) |
+| [0962-maximum-width-ramp](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0962-maximum-width-ramp) |
 | [1019-next-greater-node-in-linked-list](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
