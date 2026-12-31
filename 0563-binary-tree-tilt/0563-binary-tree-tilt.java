@@ -14,30 +14,18 @@
  * }
  */
 class Solution {
-    public int findTilt(TreeNode root) {
+    public static int tilt(TreeNode root,int tilt[]){
         if (root==null){
             return 0;
         }
-        int sum=0;
-        Stack<TreeNode> st=new Stack<>();
-        HashMap<TreeNode,Integer> mp=new HashMap<>();
-        st.push(root);
-        while (!st.isEmpty()){
-            TreeNode currnode=st.peek();
-            if (currnode.left!=null && !mp.containsKey(currnode.left)){
-                st.push(currnode.left);
-            }
-            else if (currnode.right!=null && !mp.containsKey(currnode.right)){
-                st.push(currnode.right);
-            }
-            else{
-                st.pop();
-                int left=mp.getOrDefault(currnode.left,0);
-                int right=mp.getOrDefault(currnode.right,0);
-                sum=sum+Math.abs(left-right);
-                mp.put(currnode,currnode.val+left+right);
-            }
-        }
-        return sum;
+        int left=tilt(root.left,tilt);
+        int right=tilt(root.right,tilt);
+        tilt[0]=tilt[0]+Math.abs(left-right);
+        return root.val+right+left;
+    }
+    public int findTilt(TreeNode root) {
+        int tilt[]=new int[1];
+        tilt(root,tilt);
+        return tilt[0];
     }
 }
