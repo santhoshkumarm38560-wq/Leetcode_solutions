@@ -14,36 +14,35 @@
  * }
  */
 class Solution {
-    public int longestUnivaluePath(TreeNode root) {
-         if (root==null){
+    // st.pop();
+    // int left=mp.getOrDefault(currnode.left,0);
+    // if (currnode.left!=null && currnode.val!=currnode.left.val){
+    //     left=0;
+    // }
+    // int right=mp.getOrDefault(currnode.right,0);
+    // if (currnode.right!=null && currnode.val!=currnode.right.val){
+    //     right=0;
+    // }
+    // maxuni=Math.max(maxuni, left+right);
+    // mp.put(currnode,1+Math.max(left, right));
+    public static int get(TreeNode root,int path[]){
+        if (root==null){
             return 0;
         }
-        int maxuni=0;
-        Stack<TreeNode> st=new Stack<>();
-        HashMap<TreeNode,Integer> mp=new HashMap<>();
-        st.push(root);
-        while (!st.isEmpty()){
-            TreeNode currnode=st.peek();
-            if (currnode.left!=null && !mp.containsKey(currnode.left)){
-                st.push(currnode.left);
-            }
-            else if (currnode.right!=null && !mp.containsKey(currnode.right)){
-                st.push(currnode.right);
-            }
-            else{
-                st.pop();
-                int left=mp.getOrDefault(currnode.left,0);
-                if (currnode.left!=null && currnode.val!=currnode.left.val){
-                    left=0;
-                }
-                int right=mp.getOrDefault(currnode.right,0);
-                if (currnode.right!=null && currnode.val!=currnode.right.val){
-                    right=0;
-                }
-                maxuni=Math.max(maxuni, left+right);
-                mp.put(currnode,1+Math.max(left, right));
-            }
+        int left=get(root.left,path);
+        if (root.left!=null && root.val!=root.left.val){
+            left=0;
         }
-        return maxuni; 
+        int right=get(root.right,path);
+        if (root.right!=null && root.val!=root.right.val){
+            right=0;
+        }
+        path[0]=Math.max(path[0],left+right);
+        return 1+Math.max(left,right);
+    }         
+    public int longestUnivaluePath(TreeNode root) {
+        int path[]=new int[1];
+        get(root,path);
+        return path[0];
     }
 }
