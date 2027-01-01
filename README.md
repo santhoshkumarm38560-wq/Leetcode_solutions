@@ -394,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0402-remove-k-digits) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2027-minimum-moves-to-convert-string](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2027-minimum-moves-to-convert-string) |
 | [2706-buy-two-chocolates](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2706-buy-two-chocolates) |
 ## Prefix Sum
 |  |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
+| [2027-minimum-moves-to-convert-string](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2027-minimum-moves-to-convert-string) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [3295-report-spam-message](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/3295-report-spam-message) |
 ## Bracket Sequences
