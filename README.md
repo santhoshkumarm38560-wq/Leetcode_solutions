@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2295-replace-elements-in-an-array](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2653-sliding-subarray-beauty](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2653-sliding-subarray-beauty) |
 | [2965-find-missing-and-repeated-values](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2965-find-missing-and-repeated-values) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2706-buy-two-chocolates](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/2706-buy-two-chocolates) |
 | [3731-find-missing-elements](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/3731-find-missing-elements) |
 ## Doubly-Linked List
@@ -538,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0563-binary-tree-tilt](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0687-longest-univalue-path) |
 | [0700-search-in-a-binary-search-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -550,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0687-longest-univalue-path) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -565,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0563-binary-tree-tilt](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0687-longest-univalue-path) |
 | [0700-search-in-a-binary-search-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -588,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/santhoshkumarm38560-wq/Leetcode_solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
